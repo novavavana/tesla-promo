@@ -101,18 +101,6 @@ export default function Home() {
       </div>
 
       <main className="flex-grow -mt-20 relative z-20 pb-24">
-        {/* Important Disclaimer Notice */}
-        <div className="max-w-3xl mx-auto px-4 mb-8">
-          <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-5 text-sm text-gray-200 flex flex-col sm:flex-row items-start sm:items-center justify-between shadow-xl">
-            <div>
-              <p className="font-semibold text-white uppercase tracking-wider text-xs mb-1">Disclaimer</p>
-              <p className="leading-relaxed text-gray-300">
-                This is an independent promotion and is not affiliated with, endorsed by, or sponsored by Tesla, Inc. Registration does not guarantee selection.
-              </p>
-            </div>
-          </div>
-        </div>
-
         {/* Form Section */}
         <div className="max-w-3xl mx-auto px-4">
           <div className="bg-[#1c1c1c] shadow-2xl border border-[#333] p-8 md:p-12">
